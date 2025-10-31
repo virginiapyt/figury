@@ -1,0 +1,67 @@
+﻿<Window x:Class="figury.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:figury"
+        mc:Ignorable="d" Background="LightGray"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+        <GroupBox Header="Trójkąt" Margin="5">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition/>
+                    <RowDefinition/>
+                    <RowDefinition/>
+                </Grid.RowDefinitions>
+                <UniformGrid Columns="2">
+                    <Label Content="Bok a:" 
+                           HorizontalAlignment="Right"
+                           VerticalAlignment="Center"/>
+                    <TextBox x:Name="atxt"/>
+                    <Label Content="Bok b:"/>
+                    <TextBox x:Name="btxt"/>
+                    <Label Content="Bok c:"/>
+                    <TextBox x:Name="ctxt"/>
+                </UniformGrid>
+                <Button Grid.Row="1" Margin="20 40" Click="Button_Click">Buduj</Button>
+                <TextBox Grid.Row="2" IsReadOnly="True" AcceptsReturn="True" x:Name="placeForResult"></TextBox>
+            </Grid>
+        </GroupBox>
+        <GroupBox Header="Koło" Grid.Column="1" Margin="5">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition/>
+                    <RowDefinition/>
+                    <RowDefinition/>
+                </Grid.RowDefinitions>
+                <UniformGrid Columns="1">
+                    <Label Content="Promien R"  />
+                    <TextBox Margin="20" x:Name="rtxt"/>
+                    
+                </UniformGrid>
+                <Button Grid.Row="1" Margin="20 40" Click="Button_Click_2" >Buduj</Button>
+                <TextBox Grid.Row="2" IsReadOnly="True" AcceptsReturn="True" x:Name="wynik"></TextBox>
+               </Grid>
+        </GroupBox>
+        <UniformGrid Columns="2" Grid.Column="2">
+            <Label Content="Bok a:" 
+                HorizontalAlignment="Right"
+                VerticalAlignment="Center"/>
+            <TextBox x:Name="liczbaa"/>
+            <Label Content="Bok b:"
+                   HorizontalAlignment="Right"
+                    VerticalAlignment="Center"/>
+            <TextBox x:Name="liczban"/>
+            <Button x:Name="potega" Click="potega_Click">a do n</Button>
+            <TextBlock x:Name="wynikpotegi">Wynik</TextBlock>
+        </UniformGrid>
+
+
+    </Grid>
+</Window>
